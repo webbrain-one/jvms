@@ -87,11 +87,11 @@ GLOBAL OPTIONS:
   ```json
   [
     {
-    "version":"1.9.0",
+      "version":"1.9.0",
       "url":"http://192.168.1.101/files/jdk/1.9.0.zip"
     },
     {
-    "version":"1.8.0",
+      "version":"1.8.0",
       "url":"http://192.168.1.101/files/jdk/1.8.0.zip"
     }
   ]
